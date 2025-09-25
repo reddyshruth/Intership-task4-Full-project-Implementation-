@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shruthi Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <nav class="navbar">
+    <div class="nav-right">
+      <ul class="nav-links">
+        <li><a href="#header" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">My Works</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="theme-toggle">🌙</button>
+    </div>
+  </nav>
+
+  <!-- ===== Hero Section ===== -->
+  <header id="header">
+    <div class="header-container">
+      <div class="hero-left">
+        <img src="images/user.jpg" alt="Profile" class="profile-pic">
+      </div>
+      <div class="hero-right">
+        <h3>Hello 👋</h3>
+        <h3>I'm</h3>
+        <h1>Shruthi</h1>
+        <h2>Web & Java Developer</h2>
+        <p>Professional web developer skilled in creating clean, responsive, and functional web applications.</p>
+        <div class="hero-buttons">
+          <a href="resume.pdf" class="btn" download>📄 Download Resume</a>
+          <a href="#contact" class="btn btn-outline">✉ Contact Me</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== About Section ===== -->
+  <section id="about" class="fade-in">
+    <h2>About Me</h2>
+    <p>Hi, I'm Shruthi, a B.Tech student from CMR Engineering College. Passionate about learning and coding.</p>
+
+    <!-- Tabs for Skills & Education -->
+    <div class="tab-titles">
+      <p class="tab-links active-link" onclick="openTab('skills', event)">Skills</p>
+      <p class="tab-links" onclick="openTab('education', event)">Education</p>
+    </div>
+
+    <div id="skills" class="tab-contents active-tab">
+      <ul>
+        <li><span>Programming Languages:</span> C, Python, Java</li>
+        <li><span>Web Technologies:</span> HTML, CSS, JavaScript</li>
+        <li><span>Database:</span> MySQL</li>
+        <li><span>Operating Systems:</span> Windows</li>
+      </ul>
+    </div>
+
+    <div id="education" class="tab-contents">
+      <ul>
+        <li><span>2019-2020:</span> 10th - ZP High School</li>
+        <li><span>2020-2022:</span> Intermediate - Alphores Junior College</li>
+        <li><span>2022-2026:</span> B.Tech CSE - CMR Engineering College</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== Portfolio Section ===== -->
+  <section id="portfolio">
+    <h2>My Works</h2>
+    <div class="work-list">
+      <!-- Project 1 -->
+      <div class="work">
+        <div class="work-images">
+          <img src="images/Delivery.jpg" alt="Delivery" onclick="openModal(this)">
+          <img src="images/Orderitems Deliver.jpg" alt="Order Items" onclick="openModal(this)">
+          <img src="images/PlacedItems.jpg" alt="Placed Items" onclick="openModal(this)">
+          <img src="images/Pickuping.jpg" alt="Pickuping" onclick="openModal(this)">
+          <img src="images/people-taking-photos-food.jpg" alt="Pickuping" onclick="openModal(this)">
+        </div> 
+        <div class="layer">
+          <h3>Online Food Ordering And Delivery</h3>
+          <p>Platform to order food online and manage deliveries.</p>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="work">
+        <div class="work-images">
+          <img src="images/Analyzing Resum.jpg" alt="Analyzing Resume" onclick="openModal(this)">
+          <img src="images/Resume Score.jpg" alt="Resume Score" onclick="openModal(this)">
+          <img src="images/resumechecker4.jpg" alt="Resume Checker" onclick="openModal(this)">
+          <img src="images/After Checking Resume.png" alt="After Checking" onclick="openModal(this)">
+        </div>
+        <div class="layer">
+          <h3>Resume Analyzer & Organizer</h3>
+          <p>Analyze, improve, and organize resumes using Python.</p>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="work">
+        <div class="work-images">
+          <img src="images/Inventory-Management-Dashboard-1-1024x768.png" alt="Inventory Dashboard" onclick="openModal(this)">
+          <img src="images/evocon-oee-dashboard.png" alt="OEE Dashboard" onclick="openModal(this)">
+          <img src="images/Production-efficiency-Dashboard.png" alt="Production Efficiency" onclick="openModal(this)">
+          <img src="images/Business.jpg" alt="Business" onclick="openModal(this)">
+        </div>
+        <div class="layer">
+          <h3>Online Production Management System</h3>
+          <p>Track stock, production, and efficiency for industries.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Modal ===== -->
+  <div id="imgModal" class="img-modal">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <img id="modalImg" class="modal-content">
+    <a class="prev" onclick="changeImage(-1)">&#10094;</a>
+    <a class="next" onclick="changeImage(1)">&#10095;</a>
+  </div>
+
+  <!-- ===== Contact Section ===== -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-container">
+      <div class="contact-icons">
+        <a href="https://www.linkedin.com/in/your-linkedin" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="https://github.com/your-github" target="_blank"><i class="fa-brands fa-github"></i></a>
+        <a href="mailto:your-email@example.com"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>© 2025 Shruthi | All Rights Reserved</p>
+  </footer>
+
+  <!-- ===== Scripts ===== -->
+  <script>
+    // Dark / Light Mode Toggle
+    const themeToggle = document.getElementById('theme-toggle');
+    themeToggle.addEventListener('click', () => {
+      document.body.classList.toggle('light-theme');
+      themeToggle.textContent = document.body.classList.contains('light-theme') ? '🌞' : '🌙';
+    });
+
+    // Tabs
+    function openTab(tabName, event) {
+      const tabs = document.getElementsByClassName('tab-contents');
+      const links = document.getElementsByClassName('tab-links');
+      for (let i = 0; i < tabs.length; i++) {
+        tabs[i].classList.remove('active-tab');
+        links[i].classList.remove('active-link');
+      }
+      document.getElementById(tabName).classList.add('active-tab');
+      event.currentTarget.classList.add('active-link');
+    }
+
+    // Modal Gallery
+    let currentImg;
+    function openModal(img) {
+      document.getElementById('imgModal').style.display = 'flex';
+      document.getElementById('modalImg').src = img.src;
+      currentImg = img;
+    }
+    function closeModal() { document.getElementById('imgModal').style.display = 'none'; }
+    function changeImage(direction) {
+      const imgs = currentImg.parentElement.querySelectorAll('img');
+      let index = Array.from(imgs).indexOf(currentImg);
+      index += direction;
+      if (index < 0) index = imgs.length - 1;
+      if (index >= imgs.length) index = 0;
+      currentImg = imgs[index];
+      document.getElementById('modalImg').src = currentImg.src;
+    }
+  </script>
+</body>
+</html>
